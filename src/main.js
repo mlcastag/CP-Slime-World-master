@@ -1,6 +1,6 @@
 // Code Practice: Slime World
-// Name: 
-// Date: 
+// Name: Matt Castagna
+// Date: 2/11/2026
 
 let config = {
     type: Phaser.AUTO,
